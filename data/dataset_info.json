@@ -1,4 +1,303 @@
 {
+  "gere_general": {
+    "file_name": "gere_general.jsonl",
+    "columns": {
+      "prompt": "text",
+      "response": "text"
+    }
+  },
+  "chem_sub_1": {
+    "file_name": "chem_forward_synthesis_train.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_1_test": {
+    "file_name": "chem_forward_synthesis_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_2": {
+    "file_name": "chem_molecule_captioning_train.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_2_test": {
+    "file_name": "chem_molecule_captioning_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_3": {
+    "file_name": "chem_molecule_generation_train.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_3_test": {
+    "file_name": "chem_molecule_generation_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_4": {
+    "file_name": "chem_name_i2f_train.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_4_test": {
+    "file_name": "chem_name_i2f_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_5": {
+    "file_name": "chem_name_i2s_train.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_5_test": {
+    "file_name": "chem_name_i2s_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_6": {
+    "file_name": "chem_name_s2f_train.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_6_test": {
+    "file_name": "chem_name_s2f_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_7": {
+    "file_name": "chem_name_s2i_train.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_7_test": {
+    "file_name": "chem_name_s2i_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_8": {
+    "file_name": "chem_prop_bbbp_train.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_8_test": {
+    "file_name": "chem_prop_bbbp_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_9": {
+    "file_name": "chem_prop_clintox_train.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_9_test": {
+    "file_name": "chem_prop_clintox_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_10": {
+    "file_name": "chem_prop_esol_train.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_10_test": {
+    "file_name": "chem_prop_esol_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_11": {
+    "file_name": "chem_prop_hiv_train.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_11_test": {
+    "file_name": "chem_prop_hiv_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_12": {
+    "file_name": "chem_prop_lipo_train.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_12_test": {
+    "file_name": "chem_prop_lipo_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_13": {
+    "file_name": "chem_prop_sider_train.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_13_test": {
+    "file_name": "chem_prop_sider_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_14": {
+    "file_name": "chem_retrosynthesis_train.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_sub_14_test": {
+    "file_name": "chem_retrosynthesis_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "bbbp_dataset_test": {
+    "file_name": "property_prediction-bbbp_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "clintox_dataset_test": {
+    "file_name": "property_prediction-clintox_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },"esol_dataset_test": {
+    "file_name": "property_prediction-esol_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },"hiv_dataset_test": {
+    "file_name": "property_prediction-hiv_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },"lipo_dataset_test": {
+    "file_name": "property_prediction-lipo_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },"sider_dataset_test": {
+    "file_name": "property_prediction-sider_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_dataset_train": {
+    "file_name": "propertypred_data_train.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_dataset_dev": {
+    "file_name": "propertypred_data_dev.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "chem_dataset_test": {
+    "file_name": "propertypred_data_test.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
   "identity": {
     "file_name": "identity.json"
   },

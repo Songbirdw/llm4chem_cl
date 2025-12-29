@@ -1,19 +1,32 @@
-### model
-model_name_or_path: meta-llama/Meta-Llama-3-8B-Instruct
-adapter_name_or_path: saves/llama3-8b/lora/sft
-trust_remote_code: true
+## 2.2.2 评估配置文件 (YAML 格式)
 
-### method
-finetuning_type: lora
+# 1. 模型配置：指定基础模型路径
+model:
+  # 基础模型路径 (Hugging Face 仓库或本地路径)
+  model_name_or_path: /home/dataset-assist-0/LLaMA-Factory/models/Qwen3-4B
+  # adapter_name_or_path 参数已删除，因为您未进行LoRA微调
 
-### dataset
-task: mmlu_test  # choices: [mmlu_test, ceval_validation, cmmlu_test]
-template: fewshot
-lang: en
-n_shot: 5
+# 2. 微调类型配置：设置为 None 或 full，表示评估基础模型或全参数微调模型
+method:
+  finetuning_type: None # 设置为 None 即可评估基础模型
 
-### output
-save_dir: saves/llama3-8b/lora/eval
+# 3. 数据集与评估策略配置
+dataset:
+  # 评估任务: mmlu_test (MMLU测试集)
+  task: mmlu_test
+  # 评估模板: fewshot (少样本模式)，固定值
+  template: fewshot
+  # 评估语言: en (英文)，MMLU 用英文
+  lang: en
+  # 少样本示例数量: 5个示例 (业界常用值，可根据需求调整为1/3/10)
+  n_shot: 5 
 
-### eval
-batch_size: 4
+# 4. 输出配置: 评估结果保存路径
+output:
+  # 结果保存路径 (若路径已存在，会报错，需手动删除旧路径)
+  save_dir: saves/Qwen3-4B/base_eval_mmlu
+
+# 5. 评估工程配置
+eval:
+  # 单GPU批量大小：根据GPU显存调整
+  batch_size: 4

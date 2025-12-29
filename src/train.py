@@ -14,6 +14,21 @@
 
 from llamafactory.train.tuner import run_exp
 
+# === 新增的 5 行 (及相关 import) ===
+import sys
+import os
+sys.path.append(os.getcwd()) 
+if os.environ.get("ENABLE_GERE", "0") == "1":
+    print("🚀 [GeRe] 正在尝试启用 GeRe...")
+    try:
+        from gere_patch import apply_patch
+        apply_patch()
+    except Exception as e:
+        print(f"❌ [GeRe Error] 启动失败！错误详情: {e}")
+        sys.exit(1)
+else:
+    print("ℹ️ [GeRe] 未启用 GeRe，进行普通训练。")
+# ================================
 
 def main():
     run_exp()
